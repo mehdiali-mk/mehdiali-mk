@@ -8,7 +8,7 @@
 
   <!-- Centered Dynamic Typing Subtitle -->
   <p align="center">
-    <a href="https://github.com/mehdiali-mk"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F2FE&center=true&vCenter=true&width=700&lines=Full-Stack+Web+Developer+(MERN+Stack);JavaScript+%7C+React.js+%7C+Node.js+%7C+Express.js;Problem+Solver+in+C%2C+C%2B%2B+%26+Python;Open+Source+Enthusiast+%26+Consistent+Learner" alt="Typing SVG" /></a>
+    <a href="https://github.com/mehdiali-mk"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F2FE&center=true&vCenter=true&width=700&lines=Full-Stack+Web+Developer+(MERN+Stack);JavaScript+%7C+React.js+%7C+Node.js+%7C+Express.js;Problem+Solver+in+Javascript%2C+Python%2B%2B+%26+Java;Open+Source+Enthusiast+%26+Consistent+Learner" alt="Typing SVG" /></a>
   </p>
 
   <!-- Colorful Interactive Connect & Contact Buttons -->
@@ -30,7 +30,7 @@ Name         : Mehdiali Kadiwala
 Role         : Full-Stack Web Developer (MERN Stack)
 Location     : Ahmedabad, Gujarat, India 🌍
 Core Stack   : HTML5, CSS3, JavaScript, React.js, Node.js, Express.js, MongoDB, MySQL
-Programming  : Python, C, C++
+Programming  : Javascript, Python, Java
 Focus        : Building scalable web applications & solving complex algorithmic problems
 Portfolio    : linkedin.com/in/mehdiali-mk
 Contact      : mehdialikadiwala@gmail.com
@@ -56,7 +56,7 @@ Contact      : mehdialikadiwala@gmail.com
         <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" title="JavaScript" /></a>&nbsp;
         <a href="https://www.python.org/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" title="Python" /></a>&nbsp;
         <a href="https://docs.microsoft.com/en-us/cpp/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" width="36" height="36" alt="C" title="C" /></a>&nbsp;
-        <a href="https://docs.microsoft.com/en-us/cpp/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="36" height="36" alt="C++" title="C++" /></a>
+        <a href="https://docs.oracle.com/en/java/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" width="36" height="36" alt="Java" title="Java" /></a>
       </td>
       <td align="center">
         <a href="https://reactjs.org/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" title="React.js" /></a>&nbsp;
