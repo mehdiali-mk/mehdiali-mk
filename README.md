@@ -8,7 +8,7 @@
 
   <!-- Centered Dynamic Typing Subtitle -->
   <p align="center">
-    <a href="https://github.com/mehdiali-mk"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F2FE&center=true&vCenter=true&width=700&lines=Full-Stack+Web+Developer+(MERN+Stack);JavaScript+%7C+React.js+%7C+Node.js+%7C+Express.js;Problem+Solver+in+Javascript%2C+Python%2B%2B+%26+Java;Open+Source+Enthusiast+%26+Consistent+Learner" alt="Typing SVG" /></a>
+    <a href="https://github.com/mehdiali-mk"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F2FE&center=true&vCenter=true&width=700&lines=Full-Stack+Web+Developer+(MERN+Stack);JavaScript+%7C+React.js+%7C+Node.js+%7C+Express.js;Problem+Solver+in+Javascript%2C+Python+%26+Java;Open+Source+Enthusiast+%26+Consistent+Learner" alt="Typing SVG" /></a>
   </p>
 
   <!-- Colorful Interactive Connect & Contact Buttons -->
