@@ -19,25 +19,25 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
-                            <span class="diff-handle">mehdiali-mk/Aashish_Employee_Details</span>
+                            <span class="diff-handle">mehdiali-mk/bootstrap-learning</span>
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
-                            <span class="diff-handle">mehdiali-mk/DSA-With-JAVA</span>
+                            <span class="diff-handle">mehdiali-mk/react-learning</span>
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
-                            <span class="diff-handle">mehdiali-mk/GaramThali-Food-Ordering-Platform</span>
+                            <span class="diff-handle">mehdiali-mk/TaskForge</span>
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
-                            <span class="diff-handle">mehdiali-mk/ppt-finder</span>
+                            <span class="diff-handle">mehdiali-mk/GlobeTrotter-Odoo-Hackthon</span>
                         </div>
                     </section>
                     <section>
@@ -48,8 +48,8 @@
                             <div class="diff-box deleted"></div>
                             <div class="diff-box deleted"></div>
                             <div class="diff-stats">
-                                <span class="added">   +43k</span>
-                                <span class="deleted"> -13.6k</span>
+                                <span class="added">  +125k</span>
+                                <span class="deleted"> -34.8k</span>
                             </div>
                             <span> </span>
                         </div>
@@ -60,20 +60,8 @@
                             <div class="diff-box added"></div>
                             <div class="diff-box deleted"></div>
                             <div class="diff-stats">
-                                <span class="added"> +39.1k</span>
-                                <span class="deleted">   -368</span>
-                            </div>
-                            <span> </span>
-                        </div>
-                        <div class="field">
-                            <div class="diff-box added"></div>
-                            <div class="diff-box added"></div>
-                            <div class="diff-box added"></div>
-                            <div class="diff-box deleted"></div>
-                            <div class="diff-box deleted"></div>
-                            <div class="diff-stats">
-                                <span class="added"> +11.6k</span>
-                                <span class="deleted"> -3.49k</span>
+                                <span class="added">  +108k</span>
+                                <span class="deleted">   -692</span>
                             </div>
                             <span> </span>
                         </div>
@@ -84,8 +72,20 @@
                             <div class="diff-box added"></div>
                             <div class="diff-box deleted"></div>
                             <div class="diff-stats">
-                                <span class="added"> +5.10k</span>
-                                <span class="deleted">   -921</span>
+                                <span class="added"> +55.8k</span>
+                                <span class="deleted"> -7.46k</span>
+                            </div>
+                            <span> </span>
+                        </div>
+                        <div class="field">
+                            <div class="diff-box added"></div>
+                            <div class="diff-box added"></div>
+                            <div class="diff-box added"></div>
+                            <div class="diff-box deleted"></div>
+                            <div class="diff-box deleted"></div>
+                            <div class="diff-stats">
+                                <span class="added"> +33.5k</span>
+                                <span class="deleted"> -10.2k</span>
                             </div>
                             <span> </span>
                         </div>
@@ -107,14 +107,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="111.87103775444415" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="111.87103775444415" y="0" width="107.98237154343954" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="219.85340929788367" y="0" width="82.12917857985194" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="301.98258787773557" y="0" width="75.9111203606824" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="377.89370823841796" y="0" width="43.03160667548344" height="8" fill="#b07219"/>
-                    <rect mask="url(#languages-bar)" x="420.9253149139014" y="0" width="12.228649793667863" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="433.1539647075693" y="0" width="11.527665032320256" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="444.6816297398895" y="0" width="15.318370260110436" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="111.83793051943307" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="111.83793051943307" y="0" width="107.9504151244816" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="219.78834564391465" y="0" width="82.10487318257408" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="301.8932188264887" y="0" width="75.88865514222925" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="377.78187396871795" y="0" width="43.15500474943607" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="420.93687871815405" y="0" width="12.225030833919982" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="433.161909552074" y="0" width="11.524253522755183" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="444.6861630748292" y="0" width="15.313836925170778" height="8" fill="#ededed"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -127,7 +127,7 @@
                             </div>
                             <small>
                                 <div>1.66 MB</div>
-                                <div>24.32%</div>
+                                <div>24.31%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -150,8 +150,8 @@
                                 Java
                             </div>
                             <small>
-                                <div>637 kB</div>
-                                <div>9.35%</div>
+                                <div>639 kB</div>
+                                <div>9.38%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -698,6 +698,7 @@
                                 </g>
                                 <g transform="translate(780, 0)">
                                     <rect class="day" x="0" y="4" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="0" y="19" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
                                 </g>
                             </g>
                             <g transform="translate(0, 144)">
